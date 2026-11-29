@@ -1,8 +1,8 @@
 # v1 recipe format
 
 context:
-  version: "3.3.0"
-  build_number: 4
+  version: "3.4.0"
+  build_number: 0
 
 package:
   name: ibm_db
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/i/ibm_db/ibm_db-${{ version }}.tar.gz
-  sha256: 75c6749957d202e0b6b37e1e823583bfc37b65293ee123fb287e409d7426b53d
+  sha256: 447012fb6b7011a52098469cfb2bbe733dc0642849ec6baf9e93857299e2bc3a
   patches:
     - 0001-Omit-GCC-check.patch
     - 0002-Add-wctype-include.patch
